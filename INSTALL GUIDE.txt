@@ -22,6 +22,10 @@ STEP 3 - FIRST LAUNCH
   !! Always use the .bat or its shortcut - NOT "Beach Spikers.exe".
      Opening the .exe directly makes the setup fail with
      "failed to launch command: Windows error 2".
+  The first time, a Windows permission prompt may pop up asking to
+  make changes - click YES. It turns on Windows "long path" support,
+  which the game build needs (without it the module build FAILS).
+  You only get asked once.
 
 STEP 4 - PICK YOUR GAME FILE
   Click "Choose disc image..." and select your .rvz / .iso.
@@ -60,6 +64,12 @@ PLAYING TOGETHER ONLINE
   The host either forwards port 2626 on their router, or both of you
   join the same free virtual LAN app (Tailscale, ZeroTier or Radmin VPN)
   and the joiner uses the host's VPN IP address.
+
+"THE MODULE BUILD FAILED"
+  - Make sure you started with "Play Beach Spikers.bat" (not the .exe)
+    and clicked YES on the permission prompt.
+  - Close the launcher and start "Play Beach Spikers.bat" again: it
+    clears the failed build and retries from scratch.
 
 IF SOMETHING GOES WRONG
   Send these log files:
