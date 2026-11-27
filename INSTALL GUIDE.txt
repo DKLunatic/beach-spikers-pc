@@ -1,0 +1,68 @@
+BEACH SPIKERS ON PC - INSTALL GUIDE
+====================================
+
+WHAT YOU NEED
+  - The file "BeachSpikers-ForFriends.zip" (the game's PC package).
+  - Your copy of Beach Spikers - Virtua Beach Volleyball (USA) for GameCube
+    as a .rvz or .iso file. If it's inside a .zip, unzip it first.
+  - About 1 GB of free space.
+
+STEP 1 - UNZIP THE PACKAGE
+  Right-click "BeachSpikers-ForFriends.zip" > Extract All...
+  Pick a folder you'll keep, for example:  C:\Games\BeachSpikers
+  (Don't run it from inside the zip, and don't delete the folder later.)
+
+STEP 2 - MAKE A DESKTOP SHORTCUT (optional, recommended)
+  Open the extracted "BeachSpikers-Windows" folder.
+  Right-click "Play Beach Spikers.bat" > Show more options >
+  Send to > Desktop (create shortcut).
+
+STEP 3 - FIRST LAUNCH
+  Double-click "Play Beach Spikers.bat" (or your new shortcut).
+  !! Always use the .bat or its shortcut - NOT "Beach Spikers.exe".
+     Opening the .exe directly makes the setup fail with
+     "failed to launch command: Windows error 2".
+
+STEP 4 - PICK YOUR GAME FILE
+  Click "Choose disc image..." and select your .rvz / .iso.
+
+STEP 5 - LET IT BUILD (first time only)
+  It now builds the game for your PC. This takes about 15-30 minutes.
+  Leave it running until it finishes. After this, the game starts
+  quickly every time.
+
+STEP 6 - PLAY
+  Press Play.
+
+CONTROLLER
+  Press F1 > Input and choose your controller for PORT 1 (player 1).
+  Then click "Save config".
+  If your controller shows as detected but nothing happens in-game,
+  it's assigned to the wrong port - set it on Port 1.
+
+FULLSCREEN
+  F1 > Display > Fullscreen, then press Esc.
+  Wait a few seconds for the screen to resize before pressing F1 again
+  (pressing F1 mid-resize can freeze the game).
+  The "Start in fullscreen" box doesn't work in this version.
+
+THINGS TO AVOID / KNOW
+  - Use "Save config" in the F1 menu, NOT "Save && restart".
+    Restart isn't supported on Windows and just closes the game.
+  - A crash message when you QUIT the game is a known harmless bug.
+    Your save is already written by then.
+  - A few small stutters early on are normal: the game is preparing
+    graphics effects the first time it sees them.
+
+PLAYING TOGETHER ONLINE
+  In the launcher, use "Play online..." to host or join.
+  Both players need the same game version (USA).
+  The host either forwards port 2626 on their router, or both of you
+  join the same free virtual LAN app (Tailscale, ZeroTier or Radmin VPN)
+  and the joiner uses the host's VPN IP address.
+
+IF SOMETHING GOES WRONG
+  Send these log files:
+    Build problems: %LOCALAPPDATA%\moderngekko\Logs\module-build.log
+    Game problems:  %LOCALAPPDATA%\moderngekko\Logs\ModernGekko.log
+  (Paste the %LOCALAPPDATA%... path into File Explorer's address bar.)
